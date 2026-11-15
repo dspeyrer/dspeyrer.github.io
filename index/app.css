@@ -1,0 +1,130 @@
+:root {
+	font-size: 12px;
+	font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+
+	color-scheme: light dark;
+
+	color: var(--fg);
+	background: var(--bg);
+
+	--fg: #000;
+	--fg-dark: #888;
+	--bg: #eee;
+	--border: #ccc;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--fg: #fff;
+		--fg-dark: #777;
+		--bg: #111;
+		--border: #333;
+	}
+}
+
+html {
+	height: 100%;
+}
+
+body {
+	display: flex;
+	height: 100%;
+	margin: 0;
+	padding: 10px;
+	box-sizing: border-box;
+}
+
+.text-dark {
+	color: var(--fg-dark);
+}
+
+a {
+	text-decoration: inherit;
+	color: inherit;
+	cursor: pointer;
+}
+
+input {
+	font-size: inherit;
+}
+
+button {
+	font-size: inherit;
+	cursor: pointer;
+	background: none;
+}
+
+#list {
+	margin-right: 8px;
+	width: 30em;
+	display: flex;
+	flex-direction: column;
+}
+
+#list-input {
+	border: 1px solid var(--border);
+	padding: 5px;
+	background: none;
+	box-sizing: border-box;
+	width: 100%;
+	resize: none;
+	font: inherit;
+}
+
+#list-input:focus {
+	outline: none;
+}
+
+#list-export {
+	border: 1px solid var(--border);
+	padding: 5px;
+	text-align: center;
+}
+
+#list-items {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	flex-grow: 1;
+	overflow: scroll;
+}
+
+.list-item {
+	margin: 5px 0;
+	display: flex;
+	border: 1px solid var(--border);
+}
+
+.list-item-link {
+	display: contents;
+}
+
+.list-item-thumb {
+	height: 3em;
+}
+
+.list-item-text {
+	border-width: 0 1px;
+	border-style: solid;
+	border-color: var(--border);
+	flex-grow: 1;
+	padding-left: 7.5px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	min-width: 0;
+}
+
+.list-item-text-line {
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.list-item-remove {
+	border: none;
+}
+
+#player-container {
+	flex-grow: 1;
+}

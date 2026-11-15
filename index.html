@@ -1,11 +1,68 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <meta charset="UTF-8">
-    <link rel="icon" href="data:,">
-    <title>Deven Speyrer</title>
-  </head>
-  <body>
-    Hello, world!
-  </body>
+	<head>
+		<meta charset="UTF-8">
+		<link rel="icon" href="data:,">
+		<title>Deven Speyrer</title>
+		<style>
+			:root {
+				font-size: 18px;
+				font-family: monospace, system-ui, 'Segoe UI', Roboto, sans-serif;
+
+				color-scheme: light dark;
+
+				color: var(--fg);
+				background: var(--bg);
+
+				--fg: #000;
+				--fg-dark: #555;
+				--bg: #eee;
+			}
+
+			@media (prefers-color-scheme: dark) {
+				:root {
+					--fg: #fff;
+					--fg-dark: #aaa;
+					--bg: #111;
+				}
+			}
+
+			body, html {
+				width: 100%;
+				height: 100%;
+			}
+
+			body {
+				margin: 0;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+			}
+
+			div {
+				width: 30em;
+			}
+
+			a {
+				color: var(--fg-dark);
+			}
+		</style>
+	</head>
+	<body>
+		<div>
+			<h1>Deven Speyrer</h1>
+
+			<a href="mailto:devenjspeyrer@gmail.com">Email</a>
+			<a href="https://github.com/dspeyrer/">GitHub</a>
+			<a href="https://www.linkedin.com/in/dspeyrer/">LinkedIn</a>
+
+			<p>
+				For the most part, I write native software. Here are the web projects which I have available:
+			</p>
+
+			<ul>
+				<li><a href="/index/">Index</a>, a YouTube tracker & watchlist</li>
+			</ul>
+		</div>
+	</body>
 </html>
